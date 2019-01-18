@@ -5,7 +5,7 @@ Welcome to the FightstickDisplay wiki!
 
 **A simple program written in python to display fightstick inputs.**
 # Screenshot
-![Alt text](/theme/fightstick.gif?raw=true)
+![Alt text](https://github.com/calexil/FightstickDisplay/theme/fightstick.gif?raw=true)
 # Prerequisites
 * python(2.7+)
 
